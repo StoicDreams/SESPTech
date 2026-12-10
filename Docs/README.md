@@ -1,6 +1,6 @@
 # Software Engineering Standards & Practices
 
-[Version: 0.1.40](https://github.com/StoicDreams/SESPTech)
+[Version: 0.1.41](https://github.com/StoicDreams/SESPTech)
 
 [WebUI](https://github.com/StoicDreams/WebUI)
 
